@@ -1,0 +1,373 @@
+        /*Formatting for the base things*/
+body {
+    margin:0px;
+    border:0px;
+    padding:0px;
+    font-family:'Times New Roman', Times, serif;
+    overflow-x:hidden
+}
+
+h1, h2, h3, h4, h5, h6, ul, ol, i {
+    margin:0;
+    border:0;
+    padding:0
+}
+
+h2, h3 {
+    text-align:center;
+    color:white;
+}
+
+div {  
+    background-size:cover;
+    background-position:center; 
+    margin:0px;
+    border:0px;
+    padding:0px;
+    height:100vh;
+    width:100vw;
+}
+
+p {
+    color:white;
+    font-size:20px;
+    width:40vw;
+    text-align:center;
+    margin:0 auto
+}
+        /*Control Panel Variables (Universal):*/
+
+
+/*Pushes at variable lengths for the header formatting*/
+#push {
+    width:60vw
+}
+
+#pushs {
+    width:5vw;
+}
+
+#pushm {
+    width:10vw;
+    text-align:right
+}
+
+
+/*Call ID to change formatting of the directory the user is currently in*/
+#in {
+    color:rgb(0, 0, 97);
+    text-decoration:none
+}
+
+
+/*Styling for the color and sizing of the Control Panel*/
+.controlpanel {
+    background-color:lightseagreen;
+    height:100px
+}
+
+
+/*Sizing for the Control Panel*/
+.controlpanel table {
+    margin-left:5vw;
+    margin-right:5vw;
+    width:fit-content
+}
+.controlpanel h1 {
+    margin-top:3vh;
+}
+        /*Site Formatting (Universal)*/
+        #margincall {
+            margin-left:17.5vw;
+            font-size:20px;
+            width:40vw;
+            color:white
+        }
+        #margincallpull {
+            margin-left:17.5vw;
+            font-size:20px;
+            width:40vw;
+            color:white;
+            margin-top:10vh
+        }
+        .divsizecancel{
+            height:80vh;
+        }
+        #imagedown {
+            width:280px;
+            height:280px;
+            border-radius:40%;
+            margin-top:10vh;
+        }
+        #imagepull {
+            width:450px;
+            height:280px;
+            border-radius:10px;
+            margin-left:17.5vw;
+            margin-top:10vh
+        }
+        #bottop {
+            margin-bottom:3vh;
+            margin-top:5vh
+        }
+        #side {
+            margin-left:15vw;
+            color:white;
+            font-size:20px;
+        }
+        #imagepullsize {
+            width:280px;
+            height:280px;
+            border-radius:45%;
+            margin-left:17.5vw;
+            margin-top:10vh
+        }
+        #imagesize {
+            width:280px;
+            height:280px;
+            border-radius:10px;
+        }
+        /*image (obviously)*/
+        #image {
+            width:450px;
+            height:280px;
+            border-radius:10px;
+        }
+
+
+        /*Site Endcap (Universal)*/
+
+.endcap {
+    background-color:darkgray;
+    height:20vh
+}
+
+/*Text sizing (headers)*/
+.endcap h6 {
+    font-size:20px;
+    margin:0;
+    text-align:center;
+}
+
+#margin1 {
+    margin-left:25vw
+}
+#margin2 {
+    margin-left:35vw
+}
+
+
+
+
+
+
+
+
+
+
+        /*Main HTML formatting:*/
+
+
+    /*Header*/
+
+/*Fade in and zoom effect*/
+@keyframes fadeInScale {
+    0% {
+      opacity: 0;
+      transform: scale(0.75);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  #fadein {
+    animation: fadeInScale 1s ease-out forwards;
+  }
+
+/*Header sizings*/
+.index h2 {
+    font-size:100px;
+    margin-top:200px;
+}
+
+.index h3 {
+    font-size:50px;
+    margin-top:20px;
+}
+    
+
+
+    /*Separator details*/
+.separator1 {
+    margin:0px;
+    width:100vw;
+    height:180px;
+    background-color:lightseagreen
+}
+
+#separatorheader {
+    margin:0;
+    font-size:50px;
+}
+
+
+
+    /*Site Info*/
+
+/*Background and sizing (originally in BODY but this is a DIV)*/
+.info {
+    background-image: url(images/background/main2.jpg);
+    background-size:cover;
+    background-position:center;
+    height:fit-content;
+    width:100vw;
+    font-family:'Times New Roman', Times, serif;
+    color:white;
+}
+.info h2{
+    font-size:40px;
+    width:40vw;
+    margin:0;
+    margin-top:20vh;
+    margin-left:7.5vw;
+}
+.info p, ol {
+    font-size:20px;
+    margin-left:7.5vw;
+    width:40vw;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+        /*Information Technology formatting:*/
+    .it h2 {
+        font-size:100px;
+        margin-top:200px;
+    }
+    .it h3 {
+        font-size:50px;
+        margin-top:20px;
+    }
+    .it p {
+        margin-top:200px
+    }
+
+    .it h4, ol {
+        font-size:20px;
+        width:40vw;
+        color:white
+    }
+
+
+    /*Computer Science Formatting:*/
+    .cs h2 {
+        font-size:100px;
+        margin-top:200px;
+    }
+    .cs h3 {
+        font-size:50px;
+        margin-top:20px;
+    }
+    .cs p {
+        margin-top:200px
+    }
+    .cs h4, ol {
+        font-size:20px;
+        width:40vw;
+        color:white
+    }
+
+
+    /*Computer Engineering Formatting*/
+    .ce h2 {
+        font-size:100px;
+        margin-top:200px;
+    }
+    .ce h3 {
+        font-size:50px;
+        margin-top:20px;
+    }
+    .ce p {
+        margin-top:200px
+    }
+    .ce h4, ol {
+        font-size:20px;
+        width:40vw;
+        color:white
+    }
+
+
+    #blueaway {
+        color:aqua
+    }
+    iframe {
+        width:270px;
+        height:480px;
+        margin-left:43vw
+    }
+
+
+
+
+    /*Sources*/
+
+    .format h2 {
+        font-size:100px;
+        margin-top:50px;
+    }
+    .format h3 {
+        font-size:50px;
+        margin-top:25px;
+    }
+    .format h4 {
+        font-size:15px;
+        color:white;
+        text-align:center;
+        margin-left:45vh
+    }
+    .format a {
+        text-align:center;
+        margin-left:45vh
+    }
+    .format table {
+        width:fit-content;
+    }
+
+
+
+
+/*Separate background images for each Directory*/
+.index {
+    background-image: url(images/background/main.jpg)
+}
+.it {
+    background-image: url(images/background/it.jpg);
+    height:300vh
+}
+
+.cs {
+    background-image: url(images/background/cs.jpg);
+    height:300vh
+}
+
+.ce {
+    background-image: url(images/background/ce.jpg);
+    height:350vh
+}
+
+.sources {
+    background-image: url(images/background/sources.jpg);
+    height:110vh
+}
